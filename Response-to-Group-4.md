@@ -1,0 +1,13 @@
+# Can future technologies impact us in a negative way?
+Group four’s presentation presented a lot of speculative possibilities about the future of science and technology. All the speculation is based on the technology and what we know today, so the material was based on what we can assume is going to be our technological trajectory. There was a lot of stuff that, to me, seemed unnecessary, useless, aesthetically pleasing inventions made just for the fun of it, not to solve any future problems or anything that could genuinely advance the human condition. 
+
+So, in response to one of their questions, I do believe these technologies can impact us in a negative way.  We can become too prioritized with making technologies that will not advance our societies. There will be technology that will make it seem like progress is being made, but with that same technology and knowledge, who knows what more beneficial creations could come about. Here I am referring to the possibility of 3D television, the SixthSense project, driverless cars, and the senseless use of VR, which can be used in more creative and empowering ways. While there may be inventions that are “cool,” that would be at the moment, it will pass in popularity just like many old inventions that were once cutting edge. 
+
+# Positive way?
+I more so enjoyed the possibilities of the technological trajectories for things in the field of health, and the human brain/mind. Those things are truly empowering, and can improve the human condition. However, this can raise ethical problems like the presenters mentioned. Again, that is completely speculative, because it comes down to how we use it and if the creators of those future technologies would allow room for unethical use of them. 
+
+# Are we too reliant on these technologies?
+How reliant are we going to become on future technologies if we keep advancing in such a way? This leads to their second question, about our reliance on technology. Already, with much of the technology we have today, some people already use it as a crutch. Some people cannot imagine their lives without their phones, and many people educate themselves through their devices. However, who knows how many other aspects of our lives will technologies affect as they continue to be developed. 
+
+# Conclusion
+We can either head towards a dystopic future such as the one depicted in WALL-E where we are completely reliant on technology (not to mention at the expense of our planet), or a more utopic future where we can empower ourselves as humans and continue to make beneficial and _necessary_ technologies. 
